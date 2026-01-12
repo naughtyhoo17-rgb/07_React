@@ -6,6 +6,7 @@ import Exam1 from './components/exam1'
 import Exam2 from './components/Exam2'
 import Exam6 from './components/Exam6'
 import Exam7 from './components/Exam7'
+import TodoList from './components/TodoList'
 
 function App() {
   // 상태(State) => 필요없으면 지워도 ok (컴퍼넌트에 반드시 상태가 있어야 하는 것은 아님)
@@ -26,7 +27,7 @@ function App() {
       {/* 조건부 렌더링 : 조건에 따라 렌더링
         => && 앞에 showExam이 true이면 Exam1 렌더링, false이면 렌더링 X */}
       
-      <Exam7 />
+      <TodoList />
     </>
 
 

@@ -1,5 +1,5 @@
 // JSX 예제
-import test1 from "../assets/하기와2.jpg";
+import test1 from "../assets/물범이2.jfif";
 
 const Exam5 = () => {
   return <Exam5_5 />
@@ -35,7 +35,7 @@ const Exam5_4 = () => {
 }
 
 // JSX 예제 5 : 배열을 이용한 화면 렌더링 방법(***중요 : 자주사용!!!***)
-// 클라이언트(React) <-> 서버(SpringBoot)
+// 클라이언트(React) <-> 서버(SpringBoot) : CSR.
 // 서버에서 응답받은 데이터는 대부분 배열(List) 형태
 const Exam5_5 = () => {
   // 서버에서 아래 배열을 응답받았다고 가정

@@ -1,12 +1,12 @@
 // 상태 끌어올리기(State lifting up) 
-// : 자식 컴포넌트의 상태를 부모에게 끌어올려
-// 부모에서 이용 가능하도록 해주는 것
+// : 자식 컴포넌트의 상태를 부모에게 끌어올려 부모에서 이용 가능하도록 해주는 것
 
 import { useState } from "react"
 
 // 부모 컴포넌트
 const Exam4 = () => {
   // 자식 컴포넌트의 상태 id, pw 를 부모로 끌어올려 작성
+  // (부모에 정의하여 자식에게 내려보냄)
   const [id, setId] = useState("");
   const [pw, setPw] = useState("");
 
@@ -28,7 +28,7 @@ const Exam4 = () => {
       <Pw onChangePw={onChangePw} />
       <div>
         {/* 자식이 가진 id, pw라는 상태값을 부모 컴포넌트가 알 방법이 없음!
-          -> 부모 컴포넌트로 자식의 상태,함수를 끌어올려 사용
+          => 부모 컴포넌트로 자식의 상태,함수를 끌어올려 사용 ; 상태 끌어올리기
         */}
         <button disabled={id.length === 0 || pw.length === 0}>Login</button>
       </div>
