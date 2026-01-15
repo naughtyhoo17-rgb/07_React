@@ -1,4 +1,3 @@
-import axios from "axios";
 import React, { useEffect, useState } from "react";
 import { axiosApi } from "../api/axiosAPI";
 
@@ -54,7 +53,7 @@ export default function Manager() {
         setAccountList(response.data);
       }
     } catch (error) {
-      
+      console.error("관리자 계정 목록 조회 중 에러 발생 : ", error);
     } finally {
       setIsLoading(false);
     }
@@ -148,7 +147,8 @@ export default function Manager() {
 
           
           </table>
-        </section>) }
+        </section>
+      )}
       </div>
     </>
   );

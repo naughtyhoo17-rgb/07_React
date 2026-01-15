@@ -25,7 +25,7 @@ function Login() {
             type="password" 
             id="password" 
             required 
-            onChange={globalState.changeInputPassword}
+            onChange={globalState.changeInputPw}
           />
         </div>
         <button type="submit">로그인</button>

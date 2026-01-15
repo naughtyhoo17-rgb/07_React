@@ -34,8 +34,6 @@ export default function DashBoard() {
         </div>
 
         <div className='admin-info'>
-          <p>현재 접속 관리자 : </p>
-          <button>로그아웃</button>
           <p>현재 접속 관리자 : {globalState.user.memberNickname}</p>
           <button onClick={globalState.handleLogout}>로그아웃</button>
         </div>
